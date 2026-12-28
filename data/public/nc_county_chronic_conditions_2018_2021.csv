@@ -1,0 +1,1601 @@
+county_fips,county,year,measure,definition,value
+37001,Alamance,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.3
+37001,Alamance,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.6
+37001,Alamance,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37001,Alamance,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37001,Alamance,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37001,Alamance,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37001,Alamance,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37001,Alamance,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37001,Alamance,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37001,Alamance,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37001,Alamance,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37001,Alamance,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.0
+37001,Alamance,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.4
+37001,Alamance,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.6
+37001,Alamance,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37001,Alamance,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37003,Alexander,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37003,Alexander,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37003,Alexander,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.2
+37003,Alexander,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37003,Alexander,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.6
+37003,Alexander,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37003,Alexander,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37003,Alexander,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37003,Alexander,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37003,Alexander,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37003,Alexander,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37003,Alexander,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37003,Alexander,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37003,Alexander,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37003,Alexander,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.8
+37003,Alexander,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37005,Alleghany,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),13.1
+37005,Alleghany,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),12.4
+37005,Alleghany,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.8
+37005,Alleghany,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.9
+37005,Alleghany,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37005,Alleghany,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.7
+37005,Alleghany,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37005,Alleghany,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37005,Alleghany,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37005,Alleghany,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37005,Alleghany,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37005,Alleghany,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37005,Alleghany,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37005,Alleghany,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.6
+37005,Alleghany,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),12.3
+37005,Alleghany,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37007,Anson,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37007,Anson,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37007,Anson,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.9
+37007,Anson,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.0
+37007,Anson,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.1
+37007,Anson,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.4
+37007,Anson,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37007,Anson,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37007,Anson,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37007,Anson,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37007,Anson,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37007,Anson,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37007,Anson,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37007,Anson,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37007,Anson,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.2
+37007,Anson,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.6
+37009,Ashe,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37009,Ashe,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37009,Ashe,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37009,Ashe,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37009,Ashe,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37009,Ashe,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37009,Ashe,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37009,Ashe,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37009,Ashe,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37009,Ashe,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37009,Ashe,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37009,Ashe,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37009,Ashe,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37009,Ashe,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37009,Ashe,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37009,Ashe,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37011,Avery,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37011,Avery,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37011,Avery,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.1
+37011,Avery,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37011,Avery,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.5
+37011,Avery,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37011,Avery,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37011,Avery,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.4
+37011,Avery,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.9
+37011,Avery,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37011,Avery,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37011,Avery,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37011,Avery,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37011,Avery,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.0
+37011,Avery,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37011,Avery,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.9
+37013,Beaufort,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.9
+37013,Beaufort,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37013,Beaufort,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37013,Beaufort,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.5
+37013,Beaufort,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37013,Beaufort,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37013,Beaufort,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37013,Beaufort,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.9
+37013,Beaufort,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37013,Beaufort,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37013,Beaufort,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37013,Beaufort,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37013,Beaufort,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37013,Beaufort,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37013,Beaufort,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37013,Beaufort,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37015,Bertie,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.5
+37015,Bertie,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.3
+37015,Bertie,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37015,Bertie,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37015,Bertie,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.0
+37015,Bertie,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37015,Bertie,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37015,Bertie,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37015,Bertie,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.3
+37015,Bertie,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.2
+37015,Bertie,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.9
+37015,Bertie,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37015,Bertie,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37015,Bertie,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37015,Bertie,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37015,Bertie,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.2
+37017,Bladen,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.6
+37017,Bladen,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.3
+37017,Bladen,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.2
+37017,Bladen,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.7
+37017,Bladen,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37017,Bladen,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37017,Bladen,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.6
+37017,Bladen,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.9
+37017,Bladen,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37017,Bladen,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37017,Bladen,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.1
+37017,Bladen,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.7
+37017,Bladen,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37017,Bladen,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37017,Bladen,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37017,Bladen,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37019,Brunswick,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37019,Brunswick,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37019,Brunswick,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37019,Brunswick,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37019,Brunswick,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.8
+37019,Brunswick,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37019,Brunswick,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37019,Brunswick,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37019,Brunswick,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37019,Brunswick,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37019,Brunswick,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37019,Brunswick,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37019,Brunswick,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37019,Brunswick,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37019,Brunswick,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37019,Brunswick,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.9
+37021,Buncombe,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37021,Buncombe,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37021,Buncombe,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.8
+37021,Buncombe,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37021,Buncombe,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.4
+37021,Buncombe,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.8
+37021,Buncombe,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37021,Buncombe,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37021,Buncombe,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37021,Buncombe,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37021,Buncombe,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.0
+37021,Buncombe,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.0
+37021,Buncombe,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.7
+37021,Buncombe,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.5
+37021,Buncombe,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37021,Buncombe,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37023,Burke,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37023,Burke,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.5
+37023,Burke,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37023,Burke,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37023,Burke,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37023,Burke,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37023,Burke,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37023,Burke,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37023,Burke,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37023,Burke,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37023,Burke,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37023,Burke,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37023,Burke,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37023,Burke,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.1
+37023,Burke,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37023,Burke,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37025,Cabarrus,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37025,Cabarrus,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.9
+37025,Cabarrus,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37025,Cabarrus,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.4
+37025,Cabarrus,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.9
+37025,Cabarrus,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37025,Cabarrus,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37025,Cabarrus,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.6
+37025,Cabarrus,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.0
+37025,Cabarrus,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37025,Cabarrus,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37025,Cabarrus,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37025,Cabarrus,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.8
+37025,Cabarrus,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37025,Cabarrus,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37025,Cabarrus,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.0
+37027,Caldwell,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37027,Caldwell,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.2
+37027,Caldwell,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.9
+37027,Caldwell,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.4
+37027,Caldwell,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37027,Caldwell,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37027,Caldwell,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.1
+37027,Caldwell,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37027,Caldwell,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.4
+37027,Caldwell,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37027,Caldwell,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37027,Caldwell,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37027,Caldwell,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37027,Caldwell,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37027,Caldwell,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37027,Caldwell,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37029,Camden,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37029,Camden,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37029,Camden,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37029,Camden,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.5
+37029,Camden,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.3
+37029,Camden,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37029,Camden,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37029,Camden,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.9
+37029,Camden,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.2
+37029,Camden,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37029,Camden,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37029,Camden,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37029,Camden,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37029,Camden,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.3
+37029,Camden,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.1
+37029,Camden,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37031,Carteret,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.7
+37031,Carteret,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37031,Carteret,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37031,Carteret,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37031,Carteret,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37031,Carteret,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37031,Carteret,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.9
+37031,Carteret,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37031,Carteret,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37031,Carteret,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.5
+37031,Carteret,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37031,Carteret,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.0
+37031,Carteret,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.0
+37031,Carteret,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37031,Carteret,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.3
+37031,Carteret,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37033,Caswell,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.0
+37033,Caswell,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.5
+37033,Caswell,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37033,Caswell,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37033,Caswell,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.1
+37033,Caswell,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37033,Caswell,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37033,Caswell,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.9
+37033,Caswell,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.4
+37033,Caswell,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37033,Caswell,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.3
+37033,Caswell,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37033,Caswell,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37033,Caswell,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37033,Caswell,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37033,Caswell,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37035,Catawba,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.4
+37035,Catawba,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37035,Catawba,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.8
+37035,Catawba,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37035,Catawba,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37035,Catawba,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37035,Catawba,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37035,Catawba,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37035,Catawba,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.7
+37035,Catawba,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37035,Catawba,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.2
+37035,Catawba,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37035,Catawba,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37035,Catawba,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37035,Catawba,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37035,Catawba,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37037,Chatham,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.4
+37037,Chatham,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.4
+37037,Chatham,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37037,Chatham,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.8
+37037,Chatham,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.0
+37037,Chatham,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.7
+37037,Chatham,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.8
+37037,Chatham,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37037,Chatham,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.3
+37037,Chatham,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37037,Chatham,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37037,Chatham,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.5
+37037,Chatham,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37037,Chatham,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37037,Chatham,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37037,Chatham,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.2
+37039,Cherokee,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37039,Cherokee,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37039,Cherokee,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37039,Cherokee,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37039,Cherokee,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37039,Cherokee,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.1
+37039,Cherokee,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37039,Cherokee,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37039,Cherokee,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37039,Cherokee,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37039,Cherokee,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37039,Cherokee,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.5
+37039,Cherokee,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.4
+37039,Cherokee,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37039,Cherokee,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37039,Cherokee,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37041,Chowan,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37041,Chowan,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37041,Chowan,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37041,Chowan,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37041,Chowan,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37041,Chowan,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.5
+37041,Chowan,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37041,Chowan,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.4
+37041,Chowan,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37041,Chowan,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.9
+37041,Chowan,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37041,Chowan,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.7
+37041,Chowan,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37041,Chowan,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37041,Chowan,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37041,Chowan,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37043,Clay,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.1
+37043,Clay,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37043,Clay,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37043,Clay,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.8
+37043,Clay,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37043,Clay,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37043,Clay,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37043,Clay,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37043,Clay,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37043,Clay,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37043,Clay,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37043,Clay,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37043,Clay,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37043,Clay,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37043,Clay,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37043,Clay,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37045,Cleveland,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.1
+37045,Cleveland,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37045,Cleveland,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.0
+37045,Cleveland,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37045,Cleveland,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.1
+37045,Cleveland,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37045,Cleveland,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.0
+37045,Cleveland,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37045,Cleveland,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37045,Cleveland,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.4
+37045,Cleveland,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37045,Cleveland,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37045,Cleveland,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37045,Cleveland,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37045,Cleveland,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37045,Cleveland,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37047,Columbus,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.7
+37047,Columbus,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37047,Columbus,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37047,Columbus,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37047,Columbus,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.2
+37047,Columbus,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37047,Columbus,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37047,Columbus,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.6
+37047,Columbus,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.5
+37047,Columbus,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37047,Columbus,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.1
+37047,Columbus,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37047,Columbus,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37047,Columbus,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37047,Columbus,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37047,Columbus,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.5
+37049,Craven,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37049,Craven,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37049,Craven,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37049,Craven,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37049,Craven,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37049,Craven,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37049,Craven,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.9
+37049,Craven,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37049,Craven,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37049,Craven,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.1
+37049,Craven,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37049,Craven,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37049,Craven,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.4
+37049,Craven,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37049,Craven,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37049,Craven,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37051,Cumberland,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.3
+37051,Cumberland,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.9
+37051,Cumberland,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.6
+37051,Cumberland,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37051,Cumberland,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37051,Cumberland,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37051,Cumberland,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.1
+37051,Cumberland,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.6
+37051,Cumberland,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.3
+37051,Cumberland,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.5
+37051,Cumberland,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.1
+37051,Cumberland,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37051,Cumberland,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37051,Cumberland,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37051,Cumberland,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37051,Cumberland,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37053,Currituck,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.3
+37053,Currituck,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.5
+37053,Currituck,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37053,Currituck,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37053,Currituck,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37053,Currituck,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37053,Currituck,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37053,Currituck,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.4
+37053,Currituck,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37053,Currituck,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37053,Currituck,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37053,Currituck,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37053,Currituck,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37053,Currituck,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37053,Currituck,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37053,Currituck,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37055,Dare,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37055,Dare,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.4
+37055,Dare,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.7
+37055,Dare,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),7.8
+37055,Dare,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37055,Dare,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.6
+37055,Dare,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.7
+37055,Dare,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.0
+37055,Dare,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.0
+37055,Dare,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.6
+37055,Dare,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37055,Dare,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37055,Dare,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37055,Dare,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37055,Dare,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.4
+37055,Dare,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.0
+37057,Davidson,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.4
+37057,Davidson,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.9
+37057,Davidson,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37057,Davidson,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37057,Davidson,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37057,Davidson,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37057,Davidson,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37057,Davidson,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37057,Davidson,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37057,Davidson,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.8
+37057,Davidson,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37057,Davidson,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37057,Davidson,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37057,Davidson,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37057,Davidson,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37057,Davidson,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37059,Davie,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37059,Davie,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.1
+37059,Davie,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37059,Davie,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37059,Davie,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37059,Davie,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37059,Davie,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37059,Davie,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.9
+37059,Davie,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37059,Davie,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37059,Davie,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37059,Davie,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37059,Davie,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37059,Davie,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37059,Davie,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.0
+37059,Davie,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37061,Duplin,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37061,Duplin,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37061,Duplin,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37061,Duplin,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37061,Duplin,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37061,Duplin,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37061,Duplin,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.4
+37061,Duplin,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.4
+37061,Duplin,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.7
+37061,Duplin,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.1
+37061,Duplin,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37061,Duplin,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.7
+37061,Duplin,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37061,Duplin,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37061,Duplin,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37061,Duplin,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.4
+37063,Durham,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37063,Durham,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37063,Durham,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37063,Durham,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.9
+37063,Durham,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.5
+37063,Durham,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.0
+37063,Durham,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37063,Durham,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37063,Durham,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37063,Durham,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.4
+37063,Durham,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37063,Durham,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37063,Durham,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37063,Durham,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37063,Durham,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.3
+37063,Durham,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37065,Edgecombe,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.3
+37065,Edgecombe,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.7
+37065,Edgecombe,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.2
+37065,Edgecombe,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.0
+37065,Edgecombe,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.2
+37065,Edgecombe,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37065,Edgecombe,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.4
+37065,Edgecombe,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.5
+37065,Edgecombe,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37065,Edgecombe,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.9
+37065,Edgecombe,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.2
+37065,Edgecombe,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.5
+37065,Edgecombe,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37065,Edgecombe,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.5
+37065,Edgecombe,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37065,Edgecombe,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37067,Forsyth,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.3
+37067,Forsyth,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.1
+37067,Forsyth,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37067,Forsyth,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37067,Forsyth,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37067,Forsyth,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37067,Forsyth,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.7
+37067,Forsyth,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.2
+37067,Forsyth,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.7
+37067,Forsyth,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.3
+37067,Forsyth,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37067,Forsyth,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37067,Forsyth,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37067,Forsyth,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37067,Forsyth,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37067,Forsyth,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.1
+37069,Franklin,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37069,Franklin,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37069,Franklin,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37069,Franklin,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37069,Franklin,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37069,Franklin,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37069,Franklin,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.8
+37069,Franklin,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37069,Franklin,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.6
+37069,Franklin,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37069,Franklin,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37069,Franklin,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37069,Franklin,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37069,Franklin,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37069,Franklin,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37069,Franklin,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37071,Gaston,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37071,Gaston,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.9
+37071,Gaston,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37071,Gaston,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37071,Gaston,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37071,Gaston,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37071,Gaston,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37071,Gaston,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.9
+37071,Gaston,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37071,Gaston,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37071,Gaston,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.9
+37071,Gaston,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37071,Gaston,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37071,Gaston,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37071,Gaston,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37071,Gaston,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37073,Gates,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37073,Gates,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.2
+37073,Gates,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.7
+37073,Gates,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37073,Gates,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37073,Gates,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37073,Gates,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37073,Gates,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37073,Gates,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.1
+37073,Gates,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37073,Gates,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37073,Gates,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37073,Gates,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.3
+37073,Gates,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37073,Gates,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37073,Gates,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37075,Graham,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.2
+37075,Graham,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37075,Graham,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37075,Graham,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.6
+37075,Graham,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37075,Graham,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37075,Graham,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37075,Graham,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37075,Graham,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37075,Graham,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),12.0
+37075,Graham,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.5
+37075,Graham,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37075,Graham,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37075,Graham,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37075,Graham,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37075,Graham,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37077,Granville,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.4
+37077,Granville,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37077,Granville,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37077,Granville,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.8
+37077,Granville,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.7
+37077,Granville,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37077,Granville,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37077,Granville,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37077,Granville,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37077,Granville,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37077,Granville,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37077,Granville,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37077,Granville,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.7
+37077,Granville,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37077,Granville,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37077,Granville,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37079,Greene,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37079,Greene,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.4
+37079,Greene,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37079,Greene,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37079,Greene,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37079,Greene,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37079,Greene,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37079,Greene,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.3
+37079,Greene,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.2
+37079,Greene,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.9
+37079,Greene,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37079,Greene,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.4
+37079,Greene,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37079,Greene,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37079,Greene,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.5
+37079,Greene,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37081,Guilford,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37081,Guilford,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37081,Guilford,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37081,Guilford,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.2
+37081,Guilford,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37081,Guilford,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37081,Guilford,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37081,Guilford,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37081,Guilford,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.2
+37081,Guilford,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.2
+37081,Guilford,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37081,Guilford,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.4
+37081,Guilford,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37081,Guilford,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37081,Guilford,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37081,Guilford,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.2
+37083,Halifax,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37083,Halifax,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.5
+37083,Halifax,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.6
+37083,Halifax,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.6
+37083,Halifax,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.7
+37083,Halifax,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.7
+37083,Halifax,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37083,Halifax,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),4.0
+37083,Halifax,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.9
+37083,Halifax,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37083,Halifax,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.8
+37083,Halifax,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.8
+37083,Halifax,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.6
+37083,Halifax,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.4
+37083,Halifax,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.1
+37083,Halifax,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.3
+37085,Harnett,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.6
+37085,Harnett,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37085,Harnett,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37085,Harnett,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37085,Harnett,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.0
+37085,Harnett,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.9
+37085,Harnett,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.2
+37085,Harnett,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37085,Harnett,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.1
+37085,Harnett,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37085,Harnett,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37085,Harnett,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37085,Harnett,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37085,Harnett,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37085,Harnett,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37085,Harnett,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37087,Haywood,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37087,Haywood,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37087,Haywood,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.2
+37087,Haywood,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37087,Haywood,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37087,Haywood,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37087,Haywood,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37087,Haywood,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37087,Haywood,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37087,Haywood,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.9
+37087,Haywood,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37087,Haywood,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37087,Haywood,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37087,Haywood,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37087,Haywood,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37087,Haywood,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37089,Henderson,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37089,Henderson,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.3
+37089,Henderson,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37089,Henderson,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37089,Henderson,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.8
+37089,Henderson,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.8
+37089,Henderson,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37089,Henderson,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37089,Henderson,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37089,Henderson,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37089,Henderson,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.0
+37089,Henderson,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.2
+37089,Henderson,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37089,Henderson,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37089,Henderson,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37089,Henderson,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37091,Hertford,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.2
+37091,Hertford,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.3
+37091,Hertford,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.0
+37091,Hertford,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37091,Hertford,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.4
+37091,Hertford,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37091,Hertford,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.7
+37091,Hertford,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.1
+37091,Hertford,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37091,Hertford,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37091,Hertford,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37091,Hertford,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37091,Hertford,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.6
+37091,Hertford,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37091,Hertford,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37091,Hertford,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37093,Hoke,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.6
+37093,Hoke,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.8
+37093,Hoke,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.6
+37093,Hoke,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.0
+37093,Hoke,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37093,Hoke,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.7
+37093,Hoke,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37093,Hoke,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37093,Hoke,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37093,Hoke,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.7
+37093,Hoke,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.2
+37093,Hoke,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.5
+37093,Hoke,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.8
+37093,Hoke,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37093,Hoke,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37093,Hoke,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37095,Hyde,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37095,Hyde,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.9
+37095,Hyde,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37095,Hyde,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.4
+37095,Hyde,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.2
+37095,Hyde,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.9
+37095,Hyde,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37095,Hyde,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37095,Hyde,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37095,Hyde,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37095,Hyde,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37095,Hyde,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37095,Hyde,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.9
+37095,Hyde,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.5
+37095,Hyde,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37095,Hyde,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37097,Iredell,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37097,Iredell,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.4
+37097,Iredell,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37097,Iredell,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.6
+37097,Iredell,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37097,Iredell,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.9
+37097,Iredell,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37097,Iredell,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.4
+37097,Iredell,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37097,Iredell,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.0
+37097,Iredell,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37097,Iredell,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.6
+37097,Iredell,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37097,Iredell,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37097,Iredell,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37097,Iredell,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.2
+37099,Jackson,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37099,Jackson,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37099,Jackson,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37099,Jackson,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37099,Jackson,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37099,Jackson,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37099,Jackson,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37099,Jackson,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37099,Jackson,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.4
+37099,Jackson,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37099,Jackson,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37099,Jackson,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37099,Jackson,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37099,Jackson,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.9
+37099,Jackson,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37099,Jackson,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.4
+37101,Johnston,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37101,Johnston,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37101,Johnston,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37101,Johnston,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37101,Johnston,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37101,Johnston,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37101,Johnston,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37101,Johnston,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37101,Johnston,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37101,Johnston,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37101,Johnston,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37101,Johnston,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37101,Johnston,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.1
+37101,Johnston,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37101,Johnston,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37101,Johnston,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.3
+37103,Jones,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37103,Jones,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.6
+37103,Jones,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.7
+37103,Jones,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.1
+37103,Jones,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.7
+37103,Jones,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.7
+37103,Jones,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.9
+37103,Jones,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37103,Jones,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37103,Jones,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37103,Jones,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37103,Jones,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.6
+37103,Jones,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37103,Jones,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.7
+37103,Jones,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37103,Jones,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37105,Lee,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.9
+37105,Lee,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37105,Lee,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37105,Lee,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37105,Lee,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37105,Lee,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.8
+37105,Lee,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.1
+37105,Lee,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37105,Lee,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37105,Lee,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.0
+37105,Lee,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37105,Lee,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37105,Lee,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37105,Lee,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.6
+37105,Lee,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37105,Lee,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37107,Lenoir,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.0
+37107,Lenoir,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.8
+37107,Lenoir,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.2
+37107,Lenoir,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.1
+37107,Lenoir,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.7
+37107,Lenoir,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37107,Lenoir,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.2
+37107,Lenoir,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.9
+37107,Lenoir,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.5
+37107,Lenoir,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.6
+37107,Lenoir,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37107,Lenoir,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.9
+37107,Lenoir,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37107,Lenoir,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37107,Lenoir,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37107,Lenoir,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37109,Lincoln,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.6
+37109,Lincoln,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.0
+37109,Lincoln,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37109,Lincoln,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37109,Lincoln,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37109,Lincoln,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.0
+37109,Lincoln,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37109,Lincoln,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37109,Lincoln,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.1
+37109,Lincoln,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37109,Lincoln,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.7
+37109,Lincoln,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37109,Lincoln,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37109,Lincoln,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37109,Lincoln,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37109,Lincoln,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37113,Macon,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37113,Macon,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37113,Macon,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37113,Macon,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37113,Macon,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37113,Macon,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37113,Macon,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37113,Macon,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37113,Macon,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37113,Macon,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37113,Macon,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.1
+37113,Macon,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37113,Macon,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37113,Macon,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37113,Macon,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37113,Macon,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37115,Madison,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.9
+37115,Madison,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37115,Madison,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.4
+37115,Madison,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37115,Madison,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37115,Madison,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37115,Madison,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37115,Madison,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37115,Madison,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37115,Madison,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37115,Madison,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37115,Madison,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.4
+37115,Madison,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.5
+37115,Madison,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37115,Madison,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37115,Madison,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37117,Martin,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.5
+37117,Martin,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37117,Martin,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.7
+37117,Martin,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37117,Martin,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37117,Martin,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.6
+37117,Martin,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.8
+37117,Martin,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.0
+37117,Martin,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37117,Martin,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37117,Martin,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.2
+37117,Martin,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37117,Martin,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37117,Martin,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37117,Martin,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37117,Martin,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37111,McDowell,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37111,McDowell,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37111,McDowell,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37111,McDowell,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.5
+37111,McDowell,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37111,McDowell,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37111,McDowell,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37111,McDowell,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37111,McDowell,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37111,McDowell,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37111,McDowell,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37111,McDowell,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37111,McDowell,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37111,McDowell,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37111,McDowell,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37111,McDowell,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.9
+37119,Mecklenburg,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.7
+37119,Mecklenburg,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.7
+37119,Mecklenburg,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.6
+37119,Mecklenburg,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.2
+37119,Mecklenburg,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37119,Mecklenburg,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37119,Mecklenburg,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37119,Mecklenburg,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37119,Mecklenburg,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37119,Mecklenburg,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37119,Mecklenburg,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37119,Mecklenburg,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37119,Mecklenburg,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37119,Mecklenburg,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),4.7
+37119,Mecklenburg,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.1
+37119,Mecklenburg,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37121,Mitchell,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37121,Mitchell,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37121,Mitchell,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37121,Mitchell,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37121,Mitchell,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37121,Mitchell,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37121,Mitchell,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37121,Mitchell,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37121,Mitchell,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37121,Mitchell,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.1
+37121,Mitchell,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.9
+37121,Mitchell,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37121,Mitchell,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37121,Mitchell,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37121,Mitchell,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37121,Mitchell,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37123,Montgomery,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37123,Montgomery,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.9
+37123,Montgomery,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.5
+37123,Montgomery,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37123,Montgomery,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37123,Montgomery,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37123,Montgomery,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37123,Montgomery,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37123,Montgomery,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37123,Montgomery,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.6
+37123,Montgomery,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37123,Montgomery,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37123,Montgomery,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37123,Montgomery,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37123,Montgomery,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37123,Montgomery,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37125,Moore,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37125,Moore,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.5
+37125,Moore,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.2
+37125,Moore,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37125,Moore,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37125,Moore,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37125,Moore,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37125,Moore,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37125,Moore,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.8
+37125,Moore,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.9
+37125,Moore,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.0
+37125,Moore,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37125,Moore,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37125,Moore,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37125,Moore,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.8
+37125,Moore,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37127,Nash,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.5
+37127,Nash,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.8
+37127,Nash,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.2
+37127,Nash,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37127,Nash,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37127,Nash,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37127,Nash,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37127,Nash,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37127,Nash,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.9
+37127,Nash,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.5
+37127,Nash,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.9
+37127,Nash,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37127,Nash,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.5
+37127,Nash,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37127,Nash,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37127,Nash,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37129,New Hanover,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37129,New Hanover,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37129,New Hanover,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.8
+37129,New Hanover,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37129,New Hanover,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37129,New Hanover,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37129,New Hanover,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37129,New Hanover,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37129,New Hanover,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37129,New Hanover,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.3
+37129,New Hanover,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.0
+37129,New Hanover,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.5
+37129,New Hanover,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.5
+37129,New Hanover,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37129,New Hanover,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37129,New Hanover,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37131,Northampton,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.9
+37131,Northampton,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.1
+37131,Northampton,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.8
+37131,Northampton,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.7
+37131,Northampton,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.8
+37131,Northampton,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37131,Northampton,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.4
+37131,Northampton,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.0
+37131,Northampton,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37131,Northampton,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.3
+37131,Northampton,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.6
+37131,Northampton,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.5
+37131,Northampton,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.2
+37131,Northampton,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37131,Northampton,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37131,Northampton,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37133,Onslow,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37133,Onslow,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.1
+37133,Onslow,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37133,Onslow,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37133,Onslow,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.4
+37133,Onslow,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.1
+37133,Onslow,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37133,Onslow,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37133,Onslow,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37133,Onslow,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37133,Onslow,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.6
+37133,Onslow,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.3
+37133,Onslow,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.6
+37133,Onslow,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37133,Onslow,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37133,Onslow,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37135,Orange,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37135,Orange,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37135,Orange,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.6
+37135,Orange,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.9
+37135,Orange,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37135,Orange,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37135,Orange,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.3
+37135,Orange,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.7
+37135,Orange,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37135,Orange,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.5
+37135,Orange,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.5
+37135,Orange,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37135,Orange,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.3
+37135,Orange,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),4.8
+37135,Orange,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.0
+37135,Orange,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37137,Pamlico,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.3
+37137,Pamlico,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37137,Pamlico,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37137,Pamlico,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37137,Pamlico,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37137,Pamlico,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37137,Pamlico,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37137,Pamlico,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.4
+37137,Pamlico,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37137,Pamlico,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37137,Pamlico,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37137,Pamlico,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37137,Pamlico,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37137,Pamlico,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.6
+37137,Pamlico,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37137,Pamlico,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37139,Pasquotank,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37139,Pasquotank,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37139,Pasquotank,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37139,Pasquotank,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37139,Pasquotank,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37139,Pasquotank,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37139,Pasquotank,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37139,Pasquotank,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37139,Pasquotank,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37139,Pasquotank,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37139,Pasquotank,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.2
+37139,Pasquotank,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37139,Pasquotank,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37139,Pasquotank,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.2
+37139,Pasquotank,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.1
+37139,Pasquotank,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.2
+37141,Pender,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37141,Pender,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37141,Pender,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37141,Pender,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37141,Pender,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37141,Pender,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37141,Pender,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.2
+37141,Pender,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37141,Pender,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37141,Pender,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37141,Pender,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37141,Pender,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.3
+37141,Pender,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37141,Pender,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.7
+37141,Pender,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37141,Pender,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.5
+37143,Perquimans,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37143,Perquimans,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37143,Perquimans,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37143,Perquimans,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.5
+37143,Perquimans,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37143,Perquimans,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.2
+37143,Perquimans,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37143,Perquimans,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37143,Perquimans,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37143,Perquimans,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37143,Perquimans,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.6
+37143,Perquimans,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37143,Perquimans,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37143,Perquimans,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37143,Perquimans,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37143,Perquimans,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37145,Person,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37145,Person,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.6
+37145,Person,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37145,Person,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.8
+37145,Person,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37145,Person,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37145,Person,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37145,Person,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37145,Person,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37145,Person,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.4
+37145,Person,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.4
+37145,Person,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37145,Person,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37145,Person,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37145,Person,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37145,Person,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.4
+37147,Pitt,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.2
+37147,Pitt,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.4
+37147,Pitt,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.1
+37147,Pitt,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.8
+37147,Pitt,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37147,Pitt,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37147,Pitt,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37147,Pitt,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37147,Pitt,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37147,Pitt,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.3
+37147,Pitt,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.1
+37147,Pitt,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.3
+37147,Pitt,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.5
+37147,Pitt,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37147,Pitt,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37147,Pitt,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37149,Polk,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37149,Polk,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.2
+37149,Polk,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37149,Polk,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.5
+37149,Polk,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.7
+37149,Polk,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37149,Polk,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37149,Polk,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37149,Polk,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37149,Polk,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37149,Polk,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.4
+37149,Polk,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.4
+37149,Polk,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37149,Polk,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37149,Polk,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37149,Polk,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37151,Randolph,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37151,Randolph,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37151,Randolph,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37151,Randolph,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37151,Randolph,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37151,Randolph,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37151,Randolph,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37151,Randolph,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37151,Randolph,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37151,Randolph,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37151,Randolph,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37151,Randolph,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37151,Randolph,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.8
+37151,Randolph,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37151,Randolph,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37151,Randolph,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37153,Richmond,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.1
+37153,Richmond,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.0
+37153,Richmond,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.4
+37153,Richmond,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.9
+37153,Richmond,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.9
+37153,Richmond,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37153,Richmond,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.7
+37153,Richmond,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37153,Richmond,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37153,Richmond,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37153,Richmond,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37153,Richmond,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.1
+37153,Richmond,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37153,Richmond,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.4
+37153,Richmond,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.1
+37153,Richmond,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37155,Robeson,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),12.8
+37155,Robeson,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),12.5
+37155,Robeson,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.7
+37155,Robeson,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.4
+37155,Robeson,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),16.3
+37155,Robeson,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),16.9
+37155,Robeson,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),4.2
+37155,Robeson,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.3
+37155,Robeson,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),16.0
+37155,Robeson,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),4.1
+37155,Robeson,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.7
+37155,Robeson,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.6
+37155,Robeson,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),12.1
+37155,Robeson,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),4.1
+37155,Robeson,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37155,Robeson,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),4.3
+37157,Rockingham,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37157,Rockingham,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37157,Rockingham,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37157,Rockingham,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37157,Rockingham,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37157,Rockingham,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37157,Rockingham,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.7
+37157,Rockingham,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37157,Rockingham,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37157,Rockingham,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.7
+37157,Rockingham,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37157,Rockingham,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.3
+37157,Rockingham,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37157,Rockingham,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37157,Rockingham,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.7
+37157,Rockingham,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37159,Rowan,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37159,Rowan,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37159,Rowan,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37159,Rowan,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37159,Rowan,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37159,Rowan,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.8
+37159,Rowan,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37159,Rowan,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37159,Rowan,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37159,Rowan,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37159,Rowan,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37159,Rowan,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.6
+37159,Rowan,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.2
+37159,Rowan,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.3
+37159,Rowan,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37159,Rowan,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.2
+37161,Rutherford,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37161,Rutherford,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37161,Rutherford,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37161,Rutherford,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37161,Rutherford,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37161,Rutherford,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37161,Rutherford,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.9
+37161,Rutherford,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37161,Rutherford,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.4
+37161,Rutherford,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37161,Rutherford,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37161,Rutherford,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.3
+37161,Rutherford,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37161,Rutherford,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.8
+37161,Rutherford,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.1
+37161,Rutherford,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37163,Sampson,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37163,Sampson,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.8
+37163,Sampson,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.5
+37163,Sampson,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.4
+37163,Sampson,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37163,Sampson,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37163,Sampson,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.7
+37163,Sampson,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37163,Sampson,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37163,Sampson,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37163,Sampson,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.9
+37163,Sampson,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37163,Sampson,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37163,Sampson,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37163,Sampson,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37163,Sampson,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37165,Scotland,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.1
+37165,Scotland,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.8
+37165,Scotland,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.5
+37165,Scotland,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.2
+37165,Scotland,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37165,Scotland,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37165,Scotland,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.7
+37165,Scotland,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.2
+37165,Scotland,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.0
+37165,Scotland,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.3
+37165,Scotland,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.9
+37165,Scotland,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37165,Scotland,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37165,Scotland,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.5
+37165,Scotland,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37165,Scotland,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.9
+37167,Stanly,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37167,Stanly,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37167,Stanly,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37167,Stanly,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37167,Stanly,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.2
+37167,Stanly,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37167,Stanly,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37167,Stanly,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37167,Stanly,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37167,Stanly,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37167,Stanly,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37167,Stanly,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37167,Stanly,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.1
+37167,Stanly,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37167,Stanly,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37167,Stanly,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37169,Stokes,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.4
+37169,Stokes,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37169,Stokes,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.4
+37169,Stokes,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.1
+37169,Stokes,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37169,Stokes,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.1
+37169,Stokes,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37169,Stokes,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37169,Stokes,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37169,Stokes,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37169,Stokes,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37169,Stokes,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37169,Stokes,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.1
+37169,Stokes,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37169,Stokes,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37169,Stokes,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37171,Surry,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.9
+37171,Surry,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37171,Surry,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37171,Surry,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.1
+37171,Surry,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37171,Surry,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.4
+37171,Surry,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37171,Surry,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37171,Surry,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37171,Surry,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37171,Surry,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37171,Surry,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.5
+37171,Surry,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37171,Surry,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37171,Surry,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37171,Surry,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37173,Swain,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.1
+37173,Swain,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.8
+37173,Swain,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.2
+37173,Swain,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37173,Swain,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.6
+37173,Swain,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.4
+37173,Swain,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.6
+37173,Swain,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37173,Swain,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37173,Swain,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37173,Swain,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.6
+37173,Swain,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37173,Swain,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37173,Swain,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.1
+37173,Swain,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37173,Swain,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.9
+37175,Transylvania,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37175,Transylvania,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37175,Transylvania,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37175,Transylvania,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37175,Transylvania,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.7
+37175,Transylvania,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.6
+37175,Transylvania,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37175,Transylvania,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.9
+37175,Transylvania,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37175,Transylvania,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.7
+37175,Transylvania,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.9
+37175,Transylvania,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37175,Transylvania,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37175,Transylvania,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37175,Transylvania,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37175,Transylvania,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37177,Tyrrell,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.3
+37177,Tyrrell,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.1
+37177,Tyrrell,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37177,Tyrrell,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.5
+37177,Tyrrell,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37177,Tyrrell,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37177,Tyrrell,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.9
+37177,Tyrrell,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.4
+37177,Tyrrell,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.8
+37177,Tyrrell,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37177,Tyrrell,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37177,Tyrrell,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.7
+37177,Tyrrell,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.2
+37177,Tyrrell,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37177,Tyrrell,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37177,Tyrrell,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37179,Union,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.5
+37179,Union,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.4
+37179,Union,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.7
+37179,Union,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37179,Union,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.1
+37179,Union,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.7
+37179,Union,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.7
+37179,Union,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.9
+37179,Union,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.7
+37179,Union,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.4
+37179,Union,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37179,Union,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37179,Union,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37179,Union,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.7
+37179,Union,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.1
+37179,Union,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.6
+37181,Vance,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37181,Vance,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37181,Vance,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37181,Vance,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.0
+37181,Vance,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.7
+37181,Vance,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.3
+37181,Vance,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.6
+37181,Vance,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37181,Vance,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.0
+37181,Vance,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.4
+37181,Vance,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.9
+37181,Vance,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.7
+37181,Vance,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),15.1
+37181,Vance,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.7
+37181,Vance,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.4
+37181,Vance,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.2
+37183,Wake,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.0
+37183,Wake,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.8
+37183,Wake,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.6
+37183,Wake,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),8.8
+37183,Wake,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.4
+37183,Wake,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.6
+37183,Wake,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.6
+37183,Wake,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.2
+37183,Wake,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.3
+37183,Wake,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),8.9
+37183,Wake,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),5.3
+37183,Wake,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),4.9
+37183,Wake,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),4.5
+37183,Wake,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),4.7
+37183,Wake,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37183,Wake,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.5
+37185,Warren,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.3
+37185,Warren,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.7
+37185,Warren,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.8
+37185,Warren,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.8
+37185,Warren,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.7
+37185,Warren,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.8
+37185,Warren,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37185,Warren,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37185,Warren,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.2
+37185,Warren,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37185,Warren,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37185,Warren,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.1
+37185,Warren,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.4
+37185,Warren,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.3
+37185,Warren,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37185,Warren,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37187,Washington,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.8
+37187,Washington,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.3
+37187,Washington,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.6
+37187,Washington,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.1
+37187,Washington,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.7
+37187,Washington,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),14.2
+37187,Washington,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37187,Washington,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37187,Washington,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37187,Washington,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.6
+37187,Washington,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37187,Washington,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37187,Washington,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),11.3
+37187,Washington,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37187,Washington,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.2
+37187,Washington,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.6
+37189,Watauga,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37189,Watauga,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.6
+37189,Watauga,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.4
+37189,Watauga,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.2
+37189,Watauga,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37189,Watauga,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.4
+37189,Watauga,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.8
+37189,Watauga,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37189,Watauga,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37189,Watauga,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37189,Watauga,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37189,Watauga,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37189,Watauga,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.3
+37189,Watauga,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37189,Watauga,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.8
+37189,Watauga,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),6.8
+37191,Wayne,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.3
+37191,Wayne,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.2
+37191,Wayne,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.6
+37191,Wayne,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37191,Wayne,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.4
+37191,Wayne,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.8
+37191,Wayne,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.2
+37191,Wayne,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),12.4
+37191,Wayne,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37191,Wayne,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37191,Wayne,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.2
+37191,Wayne,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.3
+37191,Wayne,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),7.9
+37191,Wayne,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37191,Wayne,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37191,Wayne,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),8.2
+37193,Wilkes,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37193,Wilkes,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.1
+37193,Wilkes,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.4
+37193,Wilkes,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.7
+37193,Wilkes,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.9
+37193,Wilkes,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.2
+37193,Wilkes,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.7
+37193,Wilkes,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37193,Wilkes,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37193,Wilkes,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37193,Wilkes,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37193,Wilkes,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37193,Wilkes,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37193,Wilkes,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37193,Wilkes,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.2
+37193,Wilkes,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.2
+37195,Wilson,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.3
+37195,Wilson,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.8
+37195,Wilson,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.4
+37195,Wilson,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.9
+37195,Wilson,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37195,Wilson,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.1
+37195,Wilson,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.5
+37195,Wilson,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.6
+37195,Wilson,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.0
+37195,Wilson,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),13.4
+37195,Wilson,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.4
+37195,Wilson,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37195,Wilson,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37195,Wilson,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.5
+37195,Wilson,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.6
+37195,Wilson,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.9
+37197,Yadkin,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.3
+37197,Yadkin,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),10.0
+37197,Yadkin,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.7
+37197,Yadkin,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37197,Yadkin,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.8
+37197,Yadkin,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.0
+37197,Yadkin,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.3
+37197,Yadkin,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.6
+37197,Yadkin,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),11.0
+37197,Yadkin,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.9
+37197,Yadkin,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.0
+37197,Yadkin,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37197,Yadkin,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37197,Yadkin,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37197,Yadkin,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),3.0
+37197,Yadkin,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37199,Yancey,2020,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.3
+37199,Yancey,2021,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),9.7
+37199,Yancey,2018,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.9
+37199,Yancey,2019,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.6
+37199,Yancey,2020,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.4
+37199,Yancey,2021,asthma_percent,Age-adjusted prevalence of asthma among adults 18 years or older (%),9.8
+37199,Yancey,2018,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),11.2
+37199,Yancey,2019,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),10.6
+37199,Yancey,2020,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.6
+37199,Yancey,2021,copd_percent,Age-adjusted prevalence of chronic obstructive pulmonary disease among adults 18 years or older (%),9.8
+37199,Yancey,2018,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.5
+37199,Yancey,2019,diabetes_percent,Age-adjusted prevalence of diabetes among adults 18 years or older (%),10.2
+37199,Yancey,2018,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37199,Yancey,2019,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9
+37199,Yancey,2020,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.8
+37199,Yancey,2021,ckd_percent,Age-adjusted prevalence of chronic kidney disease among adults 18 years or older (%),2.9

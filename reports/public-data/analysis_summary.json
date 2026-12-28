@@ -1,0 +1,43 @@
+{
+  "analysis_type": "Descriptive observations only; not validation of the senior tract ML model",
+  "source_retrieved_at": "2026-12-28T19:03:15.845348+00:00",
+  "health_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "county_year_rows_present": 785,
+  "county_year_rows_expected": 800,
+  "missing_county_years": 15,
+  "balanced_counties": 93,
+  "heat_tract_year_rows": 21288,
+  "svi_tracts": 2660,
+  "cdc_2023_senior_statewide_rate": 28.5,
+  "2023_counties_with_rates": 99,
+  "heat_tracts_without_svi": 1,
+  "svi_tracts_without_heat": 0,
+  "senior_population_in_tracts_with_at_least_10_heat_days": 49853.0,
+  "senior_population_with_matched_exposure": 1747925.0,
+  "pct_matched_seniors_in_tracts_with_at_least_10_heat_days": 2.8521246620993463,
+  "rate_unit_check_median_implied_population_over_acs_population": 0.9999772747688043,
+  "rate_unit_check_n": 98,
+  "balanced_county_change_2022_to_2023_pct": 8.054085831863599,
+  "limitations": [
+    "No observed tract-year age-65+ June\u2013August outcome panel has been acquired.",
+    "County HRI observations have no age/month strata and are not relabeled as senior outcomes.",
+    "CDC senior observation is statewide and annual for 2023 only.",
+    "SVI poverty is below 150% of poverty, all ages; not seniors below the federal poverty line.",
+    "Modeled heat-index exceedances are not Landsat land-surface temperatures.",
+    "NC dashboard layer rate label and StoryMap prose disagree on denominator scale; see source manifest.",
+    "Unpublished county-years are unknown, not zeros; published-count sums are not complete statewide totals.",
+    "County exposure is the equal-weight mean of tract values, not population-weighted exposure.",
+    "County associations are ecological, spatially dependent, and noncausal; no p-values are presented.",
+    "ACS 2018\u20132022 and condition prevalence 2021 provide contextual comparisons, not a prospective training design.",
+    "Tract senior exposure uses a fixed ACS 2018\u20132022 population snapshot with 2023 modeled heat."
+  ]
+}

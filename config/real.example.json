@@ -1,0 +1,182 @@
+{
+  "boundary_year": 2022,
+  "tracts_path": null,
+  "cache_dir": "../.cache/census",
+  "health": {
+    "path": "../data/raw/heat_ed_seniors_tract.csv",
+    "geography": "tract",
+    "age_group": "65+",
+    "season": "JJA",
+    "rate_per": 100000
+  },
+  "years": {
+    "2018": {
+      "acs_year": 2016,
+      "demographics_csv": "../data/raw/acs_2016_on_2022_tracts.csv",
+      "lst_c": {
+        "path": "../data/raw/lst_summer_2018_celsius.tif",
+        "source_year": 2018,
+        "scale": 1,
+        "offset": 0,
+        "valid_min": -50,
+        "valid_max": 90
+      },
+      "pct_impervious": {
+        "path": "../data/raw/impervious_2018.tif",
+        "source_year": 2018,
+        "valid_min": 0,
+        "valid_max": 100
+      },
+      "pct_tree_canopy": {
+        "path": "../data/raw/tree_canopy_2018.tif",
+        "source_year": 2018,
+        "valid_min": 0,
+        "valid_max": 100
+      }
+    },
+    "2019": {
+      "acs_year": 2017,
+      "demographics_csv": "../data/raw/acs_2017_on_2022_tracts.csv",
+      "lst_c": {
+        "path": "../data/raw/lst_summer_2019_celsius.tif",
+        "source_year": 2019,
+        "scale": 1,
+        "offset": 0,
+        "valid_min": -50,
+        "valid_max": 90
+      },
+      "pct_impervious": {
+        "path": "../data/raw/impervious_2019.tif",
+        "source_year": 2019,
+        "valid_min": 0,
+        "valid_max": 100
+      },
+      "pct_tree_canopy": {
+        "path": "../data/raw/tree_canopy_2019.tif",
+        "source_year": 2019,
+        "valid_min": 0,
+        "valid_max": 100
+      }
+    },
+    "2020": {
+      "acs_year": 2018,
+      "demographics_csv": "../data/raw/acs_2018_on_2022_tracts.csv",
+      "lst_c": {
+        "path": "../data/raw/lst_summer_2020_celsius.tif",
+        "source_year": 2020,
+        "scale": 1,
+        "offset": 0,
+        "valid_min": -50,
+        "valid_max": 90
+      },
+      "pct_impervious": {
+        "path": "../data/raw/impervious_2020.tif",
+        "source_year": 2020,
+        "valid_min": 0,
+        "valid_max": 100
+      },
+      "pct_tree_canopy": {
+        "path": "../data/raw/tree_canopy_2020.tif",
+        "source_year": 2020,
+        "valid_min": 0,
+        "valid_max": 100
+      }
+    },
+    "2021": {
+      "acs_year": 2019,
+      "demographics_csv": "../data/raw/acs_2019_on_2022_tracts.csv",
+      "lst_c": {
+        "path": "../data/raw/lst_summer_2021_celsius.tif",
+        "source_year": 2021,
+        "scale": 1,
+        "offset": 0,
+        "valid_min": -50,
+        "valid_max": 90
+      },
+      "pct_impervious": {
+        "path": "../data/raw/impervious_2021.tif",
+        "source_year": 2021,
+        "valid_min": 0,
+        "valid_max": 100
+      },
+      "pct_tree_canopy": {
+        "path": "../data/raw/tree_canopy_2021.tif",
+        "source_year": 2021,
+        "valid_min": 0,
+        "valid_max": 100
+      }
+    },
+    "2022": {
+      "acs_year": 2020,
+      "demographics_csv": "../data/raw/acs_2020_on_2022_tracts.csv",
+      "lst_c": {
+        "path": "../data/raw/lst_summer_2022_celsius.tif",
+        "source_year": 2022,
+        "scale": 1,
+        "offset": 0,
+        "valid_min": -50,
+        "valid_max": 90
+      },
+      "pct_impervious": {
+        "path": "../data/raw/impervious_2022.tif",
+        "source_year": 2022,
+        "valid_min": 0,
+        "valid_max": 100
+      },
+      "pct_tree_canopy": {
+        "path": "../data/raw/tree_canopy_2022.tif",
+        "source_year": 2022,
+        "valid_min": 0,
+        "valid_max": 100
+      }
+    },
+    "2023": {
+      "acs_year": 2021,
+      "demographics_csv": "../data/raw/acs_2021_on_2022_tracts.csv",
+      "lst_c": {
+        "path": "../data/raw/lst_summer_2023_celsius.tif",
+        "source_year": 2023,
+        "scale": 1,
+        "offset": 0,
+        "valid_min": -50,
+        "valid_max": 90
+      },
+      "pct_impervious": {
+        "path": "../data/raw/impervious_2023.tif",
+        "source_year": 2023,
+        "valid_min": 0,
+        "valid_max": 100
+      },
+      "pct_tree_canopy": {
+        "path": "../data/raw/tree_canopy_2023.tif",
+        "source_year": 2023,
+        "valid_min": 0,
+        "valid_max": 100
+      }
+    },
+    "2024": {
+      "acs_year": 2022,
+      "demographics_csv": "../data/raw/acs_2022_on_2022_tracts.csv",
+      "lst_c": {
+        "path": "../data/raw/lst_summer_2024_celsius.tif",
+        "source_year": 2024,
+        "scale": 1,
+        "offset": 0,
+        "valid_min": -50,
+        "valid_max": 90
+      },
+      "pct_impervious": {
+        "path": "../data/raw/impervious_2024.tif",
+        "source_year": 2024,
+        "valid_min": 0,
+        "valid_max": 100
+      },
+      "pct_tree_canopy": {
+        "path": "../data/raw/tree_canopy_2024.tif",
+        "source_year": 2024,
+        "valid_min": 0,
+        "valid_max": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "selection_rule": "Lowest mean expanding-year CV RMSE on training years only",
+  "train_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "test_years": [
+    2023,
+    2024
+  ],
+  "n_train": 795,
+  "n_test": 318,
+  "seed": 42,
+  "test_outcomes_missing": 0,
+  "cv_folds": [
+    {
+      "train_years": [
+        2018,
+        2019
+      ],
+      "validation_years": [
+        2020
+      ]
+    },
+    {
+      "train_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "validation_years": [
+        2021
+      ]
+    },
+    {
+      "train_years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "validation_years": [
+        2022
+      ]
+    }
+  ],
+  "models": {
+    "ridge": {
+      "cv_rmse": 48.23666042056058,
+      "best_parameters": {
+        "model__alpha": 10.0
+      },
+      "test": {
+        "n": 318,
+        "r2": 0.8052651388340218,
+        "rmse": 52.63188049077549,
+        "mae": 36.97712831150235
+      },
+      "test_by_year": {
+        "2023": {
+          "n": 159,
+          "r2": 0.830667097699878,
+          "rmse": 46.38370412310519,
+          "mae": 34.22288687707599
+        },
+        "2024": {
+          "n": 159,
+          "r2": 0.7833521869877527,
+          "rmse": 58.21324316520068,
+          "mae": 39.73136974592872
+        }
+      }
+    },
+    "random_forest": {
+      "cv_rmse": 29.129481184840643,
+      "best_parameters": {
+        "model__max_depth": null,
+        "model__max_features": 1.0,
+        "model__min_samples_leaf": 2,
+        "model__n_estimators": 200
+      },
+      "test": {
+        "n": 318,
+        "r2": 0.9384053480567208,
+        "rmse": 29.60046525989987,
+        "mae": 16.92653713256089
+      },
+      "test_by_year": {
+        "2023": {
+          "n": 159,
+          "r2": 0.9715295278988041,
+          "rmse": 19.019193022258868,
+          "mae": 14.736024724890905
+        },
+        "2024": {
+          "n": 159,
+          "r2": 0.9110948094085505,
+          "rmse": 37.2913580335597,
+          "mae": 19.117049540230877
+        }
+      }
+    }
+  },
+  "target_is_proxy": false,
+  "limitations": [
+    "A temporal split tests later summers in the same geography, not unseen regions.",
+    "Contemporaneous summer LST supports retrospective estimation, not preseason forecasting.",
+    "An index score is relative model output, not a probability or clinical threshold.",
+    "No uncertainty interval or ACS margin-of-error propagation is implemented."
+  ],
+  "selected_model": "random_forest",
+  "morans_i": [
+    {
+      "year": 2023,
+      "n": 159,
+      "weights": "row-standardized Queen",
+      "permutations": 999,
+      "excluded_islands": [],
+      "status": "ok",
+      "n_used": 159,
+      "I": 0.1989907062459105,
+      "expected_I": -0.006329113924050633,
+      "p_sim": 0.001,
+      "interpretation": "Exploratory permutation pseudo-p; annual tests are not multiplicity-adjusted."
+    },
+    {
+      "year": 2024,
+      "n": 159,
+      "weights": "row-standardized Queen",
+      "permutations": 999,
+      "excluded_islands": [],
+      "status": "ok",
+      "n_used": 159,
+      "I": 0.008064698947337802,
+      "expected_I": -0.006329113924050633,
+      "p_sim": 0.326,
+      "interpretation": "Exploratory permutation pseudo-p; annual tests are not multiplicity-adjusted."
+    }
+  ],
+  "importance_method": "Held-out permutation increase in RMSE; correlated features share importance.",
+  "provenance": {
+    "mode": "synthetic",
+    "seed": 42,
+    "boundary_vintage": "fictional",
+    "target_units": "synthetic summer ED visits per 100,000 seniors",
+    "validation_scope": "Software demonstration only; no real health-risk validation.",
+    "prediction_timing": "Retrospective summer exposure model, not a preseason forecast.",
+    "data_quality": {
+      "input_rows": 1120,
+      "excluded_zero_population_rows": 7,
+      "unknown_population_rows": 0,
+      "missing_predictors": {
+        "lst_c": 28,
+        "pct_impervious": 28,
+        "pct_tree_canopy": 34,
+        "pct_seniors": 29,
+        "pct_seniors_living_alone": 25,
+        "pct_seniors_below_poverty": 21,
+        "pct_housing_pre1980": 30,
+        "lst_x_senior_poverty": 49
+      },
+      "missing_outcomes_not_imputed": 0
+    },
+    "software_versions": {
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "geopandas": "1.2.1",
+      "rasterio": "1.5.2",
+      "rasterstats": "0.23.0",
+      "scikit-learn": "1.10.0",
+      "esda": "2.10.0",
+      "libpysal": "4.15.1",
+      "folium": "0.20.0"
+    }
+  },
+  "index_calibration": {
+    "reference": "Predictions from the selected model on training-period features",
+    "minimum_rate": 55.57791724773058,
+    "maximum_rate": 586.366819726194,
+    "constant_reference": false,
+    "constant_reference_score": 50,
+    "clip_to_0_100": true,
+    "below_reference_count": 0,
+    "above_reference_count": 0,
+    "tiers": "Annual rank: top ceil(10%) Critical, next to 25% High, next to 50% Moderate, rest Low; GEOID breaks ties. Constant predictions: Moderate.",
+    "critical_count": 16
+  },
+  "map_year": 2024,
+  "map_tract_count": 159
+}

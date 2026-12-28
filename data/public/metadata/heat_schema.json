@@ -1,0 +1,1157 @@
+{
+  "currentVersion": 12,
+  "id": 9,
+  "name": "main.ExtremeHeatDay3",
+  "type": "Feature Layer",
+  "serviceItemId": "ac54f07a37a14799b58975159ae074a8",
+  "cacheMaxAge": 30,
+  "displayField": "NAME",
+  "description": "main.ExtremeHeatDay3",
+  "copyrightText": "",
+  "defaultVisibility": false,
+  "editingInfo": {
+    "lastEditDate": 1741892309700,
+    "schemaLastEditDate": 1741892309700,
+    "dataLastEditDate": 1741892309700
+  },
+  "relationships": [],
+  "isDataVersioned": false,
+  "hasContingentValuesDefinition": false,
+  "supportsAppend": true,
+  "supportsCalculate": true,
+  "supportsASyncCalculate": true,
+  "supportsTruncate": true,
+  "supportsAttachmentsByUploadId": true,
+  "supportsAttachmentsResizing": true,
+  "supportsRollbackOnFailureParameter": true,
+  "supportsStatistics": true,
+  "supportsExceedsLimitStatistics": true,
+  "supportsAdvancedQueries": true,
+  "supportsValidateSql": true,
+  "supportsCoordinatesQuantization": true,
+  "supportsLayerOverrides": true,
+  "supportsTilesAndBasicQueriesMode": true,
+  "supportsFieldDescriptionProperty": true,
+  "supportsQuantizationEditMode": true,
+  "supportsColumnStoreIndex": true,
+  "supportsApplyEditsWithGlobalIds": false,
+  "supportsMultiScaleGeometry": true,
+  "supportsReturningQueryGeometry": true,
+  "enableNullGeometry": false,
+  "hasGeometryProperties": true,
+  "geometryProperties": {
+    "shapeAreaFieldName": "Shape__Area",
+    "shapeLengthFieldName": "Shape__Length",
+    "units": "esriDecimalDegrees"
+  },
+  "advancedQueryCapabilities": {
+    "supportsPagination": true,
+    "supportsPaginationOnAggregatedQueries": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsQueryWithDistance": true,
+    "supportsOutDistance": true,
+    "supportsReturningQueryExtent": true,
+    "supportsStatistics": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsQueryWithResultType": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsCountDistinct": true,
+    "supportsPercentileStatistics": true,
+    "supportsApproxPercentileStatistics": true,
+    "supportsSpatialAggregationStatistics": true,
+    "supportsTrueCurve": true,
+    "supportedSpatialAggregationStatistics": [
+      "EnvelopeAggregate",
+      "CentroidAggregate",
+      "ConvexHullAggregate"
+    ],
+    "supportsLod": true,
+    "supportsQueryWithLodSR": false,
+    "supportedLodTypes": [
+      "geohash"
+    ],
+    "supportsReturningGeometryCentroid": true,
+    "supportsReturningGeometryEnvelope": true,
+    "supportsReturningGeometryProperties": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsCurrentUserQueries": true,
+    "supportsHavingClause": true,
+    "supportsOutFieldSQLExpression": true,
+    "supportsMaxRecordCountFactor": true,
+    "supportsTopFeaturesQuery": true,
+    "supportsDisjointSpatialRel": true,
+    "supportsQueryWithCacheHint": true,
+    "supportedOperationsWithCacheHint": [
+      "query",
+      "queryTopFilter",
+      "queryAnalytics",
+      "queryAttachments",
+      "queryRelated",
+      "queryBins",
+      "queryPivot"
+    ],
+    "supportsQueryAnalytic": true,
+    "supportsQueryPivot": true,
+    "supportsQueryBins": true,
+    "supportsDefaultSR": true,
+    "supportsTranslations": false,
+    "supportsAggIds": true,
+    "supportsQueryWithCollation": true,
+    "supportsISODOW": true,
+    "supportsISOWeek": true,
+    "supportsFullTextSearch": true,
+    "fullTextSearchCapabilities": {
+      "supportsAccentSensitivity": true,
+      "supportsStopWords": true,
+      "supportsSearchOperator": true,
+      "supportsOperator": true
+    }
+  },
+  "advancedQueryAnalyticCapabilities": {
+    "supportsLinearRegression": true,
+    "supportsTrendlineRegression": true,
+    "supportsAsync": true,
+    "supportsPercentileAnalytic": true
+  },
+  "queryBinsCapabilities": {
+    "supportsAsync": true,
+    "supportsAutoIntervalBin": true,
+    "supportsFixedIntervalBin": true,
+    "supportsFixedBoundariesBin": true,
+    "supportsDateBin": true,
+    "supportsClassificationBin": true,
+    "supportsStackBy": true,
+    "supportsSplitBy": true,
+    "supportsFirstDayOfWeek": true,
+    "supportsSnapToData": true,
+    "supportsReturnFullIntervalBin": true,
+    "supportsReturnStackValueRange": true,
+    "supportsNormalization": true,
+    "supportedStatisticTypes": [
+      "COUNT",
+      "SUM",
+      "AVG",
+      "VAR",
+      "VAR_SAMP",
+      "VAR_POP",
+      "STDDEV",
+      "STDDEV_SAMP",
+      "STDDEV_POP",
+      "MIN",
+      "MAX",
+      "PERCENTILE_CONT",
+      "PERCENTILE_DISC",
+      "APPROX_PERCENTILE_CONT",
+      "APPROX_PERCENTILE_DISC",
+      "CentroidAggregate",
+      "EnvelopeAggregate",
+      "ConvexHullAggregate"
+    ],
+    "supportedNormalizationTypes": [
+      "boxCox",
+      "field",
+      "inverse",
+      "log",
+      "naturalLog",
+      "percentOfTotal",
+      "squareRoot"
+    ]
+  },
+  "supportedOperationsWithCollation": "query,addField,updateField",
+  "advancedEditingCapabilities": {
+    "supportedSqlFormatsInCalculate": [
+      "standard"
+    ],
+    "supportsAsyncApplyEdits": true,
+    "supportsReturnEditResults": true,
+    "supportsApplyEditsbyUploadID": true,
+    "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+    "supportsTranslation": false,
+    "supportsMaxTranslations": 10
+  },
+  "infoInEstimates": [
+    "extent",
+    "count"
+  ],
+  "useStandardizedQueries": true,
+  "geometryType": "esriGeometryPolygon",
+  "minScale": 0,
+  "maxScale": 0,
+  "extent": {
+    "xmin": -84.32182099999994,
+    "ymin": 33.837844000000075,
+    "xmax": -75.45995199999993,
+    "ymax": 36.588137000000025,
+    "spatialReference": {
+      "wkid": 4269,
+      "latestWkid": 4269
+    }
+  },
+  "spatialReference": {
+    "wkid": 4269,
+    "latestWkid": 4269
+  },
+  "drawingInfo": {
+    "renderer": {
+      "type": "uniqueValue",
+      "field1": "value_comparison",
+      "defaultSymbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          130,
+          130,
+          130,
+          255
+        ],
+        "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+            110,
+            110,
+            110,
+            255
+          ],
+          "width": 0.7
+        }
+      },
+      "defaultLabel": "<all other values>",
+      "uniqueValueInfos": [
+        {
+          "symbol": {
+            "type": "esriSFS",
+            "style": "esriSFSSolid",
+            "color": [
+              255,
+              255,
+              190,
+              255
+            ],
+            "outline": {
+              "type": "esriSLS",
+              "style": "esriSLSSolid",
+              "color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "width": 0.7
+            }
+          },
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "symbol": {
+            "type": "esriSFS",
+            "style": "esriSFSSolid",
+            "color": [
+              255,
+              211,
+              127,
+              255
+            ],
+            "outline": {
+              "type": "esriSLS",
+              "style": "esriSLSSolid",
+              "color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "width": 0.7
+            }
+          },
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "symbol": {
+            "type": "esriSFS",
+            "style": "esriSFSSolid",
+            "color": [
+              230,
+              152,
+              0,
+              255
+            ],
+            "outline": {
+              "type": "esriSLS",
+              "style": "esriSLSSolid",
+              "color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "width": 0.8
+            }
+          },
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "symbol": {
+            "type": "esriSFS",
+            "style": "esriSFSSolid",
+            "color": [
+              168,
+              56,
+              0,
+              255
+            ],
+            "outline": {
+              "type": "esriSLS",
+              "style": "esriSLSSolid",
+              "color": [
+                0,
+                0,
+                0,
+                255
+              ],
+              "width": 0.7
+            }
+          },
+          "value": "4",
+          "label": "4"
+        }
+      ],
+      "fieldDelimiter": ",",
+      "authoringInfo": {
+        "colorRamp": {
+          "type": "multipart",
+          "colorRamps": [
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                184,
+                234,
+                252,
+                255
+              ],
+              "toColor": [
+                184,
+                234,
+                252,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                252,
+                179,
+                246,
+                255
+              ],
+              "toColor": [
+                252,
+                179,
+                246,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                230,
+                252,
+                182,
+                255
+              ],
+              "toColor": [
+                230,
+                252,
+                182,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                252,
+                195,
+                179,
+                255
+              ],
+              "toColor": [
+                252,
+                195,
+                179,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                189,
+                197,
+                252,
+                255
+              ],
+              "toColor": [
+                189,
+                197,
+                252,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                199,
+                252,
+                223,
+                255
+              ],
+              "toColor": [
+                199,
+                252,
+                223,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                252,
+                215,
+                232,
+                255
+              ],
+              "toColor": [
+                252,
+                215,
+                232,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                252,
+                246,
+                215,
+                255
+              ],
+              "toColor": [
+                252,
+                246,
+                215,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                179,
+                252,
+                183,
+                255
+              ],
+              "toColor": [
+                179,
+                252,
+                183,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                230,
+                212,
+                252,
+                255
+              ],
+              "toColor": [
+                230,
+                212,
+                252,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                252,
+                182,
+                192,
+                255
+              ],
+              "toColor": [
+                252,
+                182,
+                192,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                224,
+                187,
+                252,
+                255
+              ],
+              "toColor": [
+                224,
+                187,
+                252,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                207,
+                252,
+                249,
+                255
+              ],
+              "toColor": [
+                207,
+                252,
+                249,
+                255
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": null
+  },
+  "allowGeometryUpdates": true,
+  "trueCurveSupportMode": "OGC",
+  "supportedCurveTypes": [
+    "esriGeometryCircularArc"
+  ],
+  "supportedTrueCurvePbfFeatureEncodings": [
+    "esriCompressedShapeBuffer",
+    "esriDefault"
+  ],
+  "allowTrueCurvesUpdates": true,
+  "onlyAllowTrueCurveUpdatesByTrueCurveClients": false,
+  "hasAttachments": false,
+  "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+  "hasMetadata": true,
+  "hasM": false,
+  "hasZ": false,
+  "objectIdField": "fid",
+  "uniqueIdField": {
+    "name": "fid",
+    "isSystemMaintained": true
+  },
+  "globalIdField": "",
+  "typeIdField": "value_comparison",
+  "collation": {
+    "locale": "neutral",
+    "caseSensitive": false,
+    "accentSensitive": true
+  },
+  "fields": [
+    {
+      "name": "fid",
+      "type": "esriFieldTypeOID",
+      "alias": "fid",
+      "sqlType": "sqlTypeOther",
+      "nullable": false,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "place",
+      "type": "esriFieldTypeDouble",
+      "alias": "place",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "measurevar_id",
+      "type": "esriFieldTypeString",
+      "alias": "measurevar_id",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Year",
+      "type": "esriFieldTypeInteger",
+      "alias": "Year",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "County",
+      "type": "esriFieldTypeString",
+      "alias": "County",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "place_type",
+      "type": "esriFieldTypeString",
+      "alias": "place_type",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Value",
+      "type": "esriFieldTypeInteger",
+      "alias": "Value",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "upper_legend",
+      "type": "esriFieldTypeInteger",
+      "alias": "upper_legend",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "lower_legend",
+      "type": "esriFieldTypeInteger",
+      "alias": "lower_legend",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "measure1",
+      "type": "esriFieldTypeString",
+      "alias": "measure1",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "measure2",
+      "type": "esriFieldTypeString",
+      "alias": "measure2",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "measure3",
+      "type": "esriFieldTypeString",
+      "alias": "measure3",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "measure4",
+      "type": "esriFieldTypeString",
+      "alias": "measure4",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "percentile",
+      "type": "esriFieldTypeDouble",
+      "alias": "percentile",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "value_comparison",
+      "type": "esriFieldTypeString",
+      "alias": "value_comparison",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "State",
+      "type": "esriFieldTypeString",
+      "alias": "State",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "measure_type",
+      "type": "esriFieldTypeString",
+      "alias": "measure_type",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "STATEFP",
+      "type": "esriFieldTypeString",
+      "alias": "STATEFP",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "COUNTYFP",
+      "type": "esriFieldTypeString",
+      "alias": "COUNTYFP",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "TRACTCE",
+      "type": "esriFieldTypeString",
+      "alias": "TRACTCE",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "GEOIDFQ",
+      "type": "esriFieldTypeString",
+      "alias": "GEOIDFQ",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "NAME",
+      "type": "esriFieldTypeString",
+      "alias": "NAME",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "NAMELSAD",
+      "type": "esriFieldTypeString",
+      "alias": "NAMELSAD",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "MTFCC",
+      "type": "esriFieldTypeString",
+      "alias": "MTFCC",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "FUNCSTAT",
+      "type": "esriFieldTypeString",
+      "alias": "FUNCSTAT",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "ALAND",
+      "type": "esriFieldTypeDouble",
+      "alias": "ALAND",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "AWATER",
+      "type": "esriFieldTypeDouble",
+      "alias": "AWATER",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "INTPTLAT",
+      "type": "esriFieldTypeString",
+      "alias": "INTPTLAT",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "INTPTLON",
+      "type": "esriFieldTypeString",
+      "alias": "INTPTLON",
+      "sqlType": "sqlTypeOther",
+      "length": 2147483647,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Shape__Area",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape__Area",
+      "sqlType": "sqlTypeDouble",
+      "nullable": true,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Shape__Length",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape__Length",
+      "sqlType": "sqlTypeDouble",
+      "nullable": true,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null
+    }
+  ],
+  "indexes": [
+    {
+      "name": "PK__MAIN_EXT__D9908D6480EB8B83",
+      "fields": "fid",
+      "isAscending": true,
+      "isUnique": true,
+      "description": "",
+      "indexType": "Attribute"
+    },
+    {
+      "name": "Shape__Area_Index",
+      "fields": "Shape__Area",
+      "isAscending": true,
+      "isUnique": false,
+      "description": "",
+      "indexType": "Attribute"
+    },
+    {
+      "name": "Shape__Length_Index",
+      "fields": "Shape__Length",
+      "isAscending": true,
+      "isUnique": false,
+      "description": "",
+      "indexType": "Attribute"
+    },
+    {
+      "name": "user_1229.MAIN_EXTREMEHEATDAY3_MAIN_EXTREMEHEATDAY32_Shape_sidx",
+      "fields": "Shape",
+      "isAscending": true,
+      "isUnique": false,
+      "description": "Shape Index",
+      "indexType": "Spatial"
+    }
+  ],
+  "dateFieldsTimeReference": {
+    "timeZone": "UTC",
+    "timeZoneIANA": "Etc/UTC",
+    "respectsDaylightSaving": false
+  },
+  "preferredTimeReference": null,
+  "types": [
+    {
+      "id": "1",
+      "name": "1",
+      "domains": {},
+      "templates": [
+        {
+          "name": "1",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPolygon",
+          "prototype": {
+            "attributes": {
+              "INTPTLAT": null,
+              "INTPTLON": null,
+              "place": null,
+              "measurevar_id": null,
+              "Year": null,
+              "County": null,
+              "place_type": null,
+              "Value": null,
+              "upper_legend": null,
+              "lower_legend": null,
+              "measure1": null,
+              "measure2": null,
+              "measure3": null,
+              "measure4": null,
+              "percentile": null,
+              "value_comparison": "1",
+              "State": null,
+              "measure_type": null,
+              "STATEFP": null,
+              "COUNTYFP": null,
+              "TRACTCE": null,
+              "GEOIDFQ": null,
+              "NAME": null,
+              "NAMELSAD": null,
+              "MTFCC": null,
+              "FUNCSTAT": null,
+              "ALAND": null,
+              "AWATER": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "2",
+      "domains": {},
+      "templates": [
+        {
+          "name": "2",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPolygon",
+          "prototype": {
+            "attributes": {
+              "INTPTLAT": null,
+              "INTPTLON": null,
+              "place": null,
+              "measurevar_id": null,
+              "Year": null,
+              "County": null,
+              "place_type": null,
+              "Value": null,
+              "upper_legend": null,
+              "lower_legend": null,
+              "measure1": null,
+              "measure2": null,
+              "measure3": null,
+              "measure4": null,
+              "percentile": null,
+              "value_comparison": "2",
+              "State": null,
+              "measure_type": null,
+              "STATEFP": null,
+              "COUNTYFP": null,
+              "TRACTCE": null,
+              "GEOIDFQ": null,
+              "NAME": null,
+              "NAMELSAD": null,
+              "MTFCC": null,
+              "FUNCSTAT": null,
+              "ALAND": null,
+              "AWATER": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "3",
+      "domains": {},
+      "templates": [
+        {
+          "name": "3",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPolygon",
+          "prototype": {
+            "attributes": {
+              "INTPTLAT": null,
+              "INTPTLON": null,
+              "place": null,
+              "measurevar_id": null,
+              "Year": null,
+              "County": null,
+              "place_type": null,
+              "Value": null,
+              "upper_legend": null,
+              "lower_legend": null,
+              "measure1": null,
+              "measure2": null,
+              "measure3": null,
+              "measure4": null,
+              "percentile": null,
+              "value_comparison": "3",
+              "State": null,
+              "measure_type": null,
+              "STATEFP": null,
+              "COUNTYFP": null,
+              "TRACTCE": null,
+              "GEOIDFQ": null,
+              "NAME": null,
+              "NAMELSAD": null,
+              "MTFCC": null,
+              "FUNCSTAT": null,
+              "ALAND": null,
+              "AWATER": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "4",
+      "domains": {},
+      "templates": [
+        {
+          "name": "4",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPolygon",
+          "prototype": {
+            "attributes": {
+              "INTPTLAT": null,
+              "INTPTLON": null,
+              "place": null,
+              "measurevar_id": null,
+              "Year": null,
+              "County": null,
+              "place_type": null,
+              "Value": null,
+              "upper_legend": null,
+              "lower_legend": null,
+              "measure1": null,
+              "measure2": null,
+              "measure3": null,
+              "measure4": null,
+              "percentile": null,
+              "value_comparison": "4",
+              "State": null,
+              "measure_type": null,
+              "STATEFP": null,
+              "COUNTYFP": null,
+              "TRACTCE": null,
+              "GEOIDFQ": null,
+              "NAME": null,
+              "NAMELSAD": null,
+              "MTFCC": null,
+              "FUNCSTAT": null,
+              "ALAND": null,
+              "AWATER": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "templates": [],
+  "supportedQueryFormats": "JSON, geoJSON, PBF",
+  "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+  "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+  "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+  "supportedConvertFileFormats": "JSON,PBF,Parquet",
+  "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+  "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelDisjoint",
+    "esriSpatialRelRelation"
+  ],
+  "guidFormat": "",
+  "supportsContingentValues": true,
+  "supportsEditingContingentValues": true,
+  "supportedContingentValuesFormats": "JSON, PBF",
+  "supportsFieldGroups": true,
+  "supportedSyncDataOptions": 49412,
+  "hasStaticData": false,
+  "maxRecordCount": 2000,
+  "standardMaxRecordCount": 2000,
+  "maxIdsCount": 1000000,
+  "standardMaxRecordCountNoGeometry": 32000,
+  "tileMaxRecordCount": 4000,
+  "maxRecordCountFactor": 1,
+  "capabilities": "Query"
+}

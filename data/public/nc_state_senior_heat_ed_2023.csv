@@ -1,0 +1,2 @@
+state_fips,state,year,age_group,ed_rate_per_100k_seniors,period,measure_id,source_url
+37,North Carolina,2023,65+,28.5,annual,439,https://ephtracking.cdc.gov/apigateway/api/v1/getCoreHolder/439/3/1/37/1/2023/0/0?AgeBandId=5

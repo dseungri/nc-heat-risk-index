@@ -1,0 +1,87 @@
+{
+  "retrieved_at": "2026-12-28T19:03:15.845348+00:00",
+  "sources": [
+    {
+      "file": "nc_county_heat_ed_2016_2023.csv",
+      "url": "https://services.arcgis.com/iFBq2AW9XO0jYYF7/arcgis/rest/services/HRI_ED3/FeatureServer/123",
+      "description": "NC Climate Impact Compendium county annual all-age heat-related ED counts and crude rates",
+      "rows": 785,
+      "sha256": "af261f608295ecaa35e38a9f86fff8936975e0f19b2c8531474b481ce1bccca3",
+      "age_specific": false,
+      "rate_per": 100000,
+      "source_unit_conflict": "StoryMap prose says per 10,000; layer measure labels say per 100,000. Layer labels are retained; count/population consistency is audited in the analysis report."
+    },
+    {
+      "file": "nc_tract_extreme_heat_days_2016_2023.csv",
+      "url": "https://services.arcgis.com/iFBq2AW9XO0jYYF7/arcgis/rest/services/main_ExtremeHeatDay3/FeatureServer/9",
+      "description": "Modeled tract extreme heat days; StoryMap definition: daily maximum heat index exceeds 95\u00b0F",
+      "rows": 21288,
+      "sha256": "95f2e8a79365770c35894a82f74dc8289229026af8c4cfa46793b5121d9e6821",
+      "temporal_scope": "Annual source values; CDC historical heat product describes May\u2013September",
+      "not_lst": true
+    },
+    {
+      "file": "nc_county_chronic_conditions_2018_2021.csv",
+      "url": "https://services.arcgis.com/iFBq2AW9XO0jYYF7/arcgis/rest/services/main_Asthma_CKD_Diabetes_COPD/FeatureServer/33",
+      "description": "NC dashboard age-adjusted adult 18+ asthma, CKD, COPD, and diabetes prevalence (%)",
+      "rows": 1600,
+      "sha256": "492eb63a33fd278c8dcd576cb62235a673c31bd6b4b8c4d61c3a541132e19743",
+      "age_specific": false,
+      "modeled_prevalence": true
+    },
+    {
+      "file": "nc_county_svi_2022.csv",
+      "url": "https://svi2.cdc.gov/webapi/Documents/download?year=2022&type=csv&category=states_counties&name=NORTHCAROLINA_COUNTY",
+      "description": "CDC/ATSDR SVI 2022 state-ranked observations; ACS 2018\u20132022 estimates",
+      "rows": 100,
+      "sha256": "4321b304e3a894fcd33410dcdfcb413cbe901b7d2cafb2e8f2f69ea9af99dbe7",
+      "age_specific": "65+ population only, not senior illness or senior poverty",
+      "original_sha256": "a567b78952ad416bd8150b04f1eb667a0f8555ddc4f2c16e9d3e287d04b1ef8e"
+    },
+    {
+      "file": "nc_tract_svi_2022.csv",
+      "url": "https://svi2.cdc.gov/webapi/Documents/download?year=2022&type=csv&category=states&name=NORTHCAROLINA",
+      "description": "CDC/ATSDR SVI 2022 state-ranked observations; ACS 2018\u20132022 estimates",
+      "rows": 2660,
+      "sha256": "d1e71c07f0c1a334eb26f4d0304c0cffa63d11fdf3ac9952d1291fc0e97de1d8",
+      "age_specific": "65+ population only, not senior illness or senior poverty",
+      "original_sha256": "2de3ec020fecb57337c93e2973f34ad493d4a00e98050a321f635da54f3b6c68"
+    },
+    {
+      "file": "nc_counties_simplified.geojson",
+      "url": "https://services.arcgis.com/iFBq2AW9XO0jYYF7/arcgis/rest/services/HRI_ED3/FeatureServer/123/query",
+      "parameters": {
+        "f": "geojson",
+        "where": "Year = 2016 AND measurevar_id = 'hri_hosp_count'",
+        "outFields": "County,FIPS",
+        "returnGeometry": "true",
+        "outSR": 4326,
+        "maxAllowableOffset": 0.002,
+        "resultRecordCount": 1000
+      },
+      "description": "Public dashboard county geometry simplified to ~0.002 degrees for display only",
+      "rows": 100,
+      "sha256": "4d6aabe89ca266996f3ddd6c0c4f93598184a2c4423b63bd61421711303d3d6d"
+    },
+    {
+      "file": "nc_state_senior_heat_ed_2023.csv",
+      "url": "https://ephtracking.cdc.gov/apigateway/api/v1/getCoreHolder/439/3/1/37/1/2023/0/0?AgeBandId=5",
+      "description": "CDC Tracking measure 439: published annual age-65+ NC statewide ED rate",
+      "rows": 1,
+      "sha256": "5ef4634fd07b039aa5c8d52bfc243329bfb4187b57582afc5f03f2174fd60935",
+      "age_specific": true,
+      "geography": "state",
+      "originally_retrieved_at": "2026-12-28",
+      "refresh_status": "Archived observed response; automatic refresh disabled after anonymous API rate limiting",
+      "original_sha256": "5a8c4eda2a03bf58d8d3c71d92bff45042de28b10748f15ea118b88f4629849e"
+    }
+  ],
+  "limitations": [
+    "No observed tract-year age-65+ June\u2013August outcome panel has been acquired.",
+    "County HRI observations have no age/month strata and are not relabeled as senior outcomes.",
+    "CDC senior observation is statewide and annual for 2023 only.",
+    "SVI poverty is below 150% of poverty, all ages; not seniors below the federal poverty line.",
+    "Modeled heat-index exceedances are not Landsat land-surface temperatures.",
+    "NC dashboard layer rate label and StoryMap prose disagree on denominator scale; see source manifest."
+  ]
+}
