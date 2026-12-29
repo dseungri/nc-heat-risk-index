@@ -15,7 +15,7 @@ from shapely.geometry import box
 
 from main import main
 from src.ingest import (CRS, DEMOGRAPHICS, acs_variable_groups, align_health,
-                        demographics_from_counts, generate_synthetic_data,
+                        demographics_from_counts, generate_simulated_data,
                         harmonize_acs_counts, load_health, load_real_data, fetch_acs, _get_json,
                         normalize_id, zonal_mean)
 from src.index_and_map import INDEX, assign_tiers, make_risk_index
@@ -25,7 +25,7 @@ from src.train import predict_rates, residual_morans_i, temporal_folds, train_mo
 
 @pytest.fixture(scope="module")
 def fitted():
-    tracts, raw, _ = generate_synthetic_data(32)
+    tracts, raw, _ = generate_simulated_data(32)
     panel, _ = prepare_panel(raw)
     result = train_models(panel, tracts, quick=True, permutations=19)
     return tracts, panel, result
@@ -61,7 +61,7 @@ def test_preprocessing_is_fit_only_on_training():
 
 
 def test_missing_outcomes_never_imputed_and_zero_population_dropped():
-    _, panel, _ = generate_synthetic_data(20)
+    _, panel, _ = generate_simulated_data(20)
     panel.loc[1, "ed_rate"] = np.nan
     panel.loc[2, "pct_seniors_below_poverty"] = -666666666
     panel.loc[3, "pct_tree_canopy"] = 255
@@ -72,9 +72,9 @@ def test_missing_outcomes_never_imputed_and_zero_population_dropped():
     assert clean.loc[clean.GEOID == panel.loc[3, "GEOID"], "pct_tree_canopy"].isna().any()
 
 
-def test_synthetic_reproducibility_and_duplicates():
-    _, a, _ = generate_synthetic_data(16)
-    _, b, _ = generate_synthetic_data(16)
+def test_simulated_reproducibility_and_duplicates():
+    _, a, _ = generate_simulated_data(16)
+    _, b, _ = generate_simulated_data(16)
     pd.testing.assert_frame_equal(a, b)
     with pytest.raises(ValueError, match="one record"):
         prepare_panel(pd.concat([a, a.iloc[:1]]))
@@ -251,14 +251,14 @@ def test_raster_reprojection_and_no_overlap(tmp_path):
 
 
 def test_moran_handles_islands_and_constant_residuals():
-    tracts, panel, _ = generate_synthetic_data(16)
+    tracts, panel, _ = generate_simulated_data(16)
     predictions = panel[panel.year == 2024][["GEOID", "year"]].copy()
     predictions["residual"] = 1
     assert "undefined" in residual_morans_i(tracts, predictions, permutations=9)[0]["status"]
 
 
 def test_real_manifest_ingestion_offline(tmp_path):
-    tracts, panel, _ = generate_synthetic_data(12)
+    tracts, panel, _ = generate_simulated_data(12)
     tracts.to_file(tmp_path / "tracts.geojson", driver="GeoJSON")
     annual = panel[panel.year == 2018]
     annual[["GEOID", *DEMOGRAPHICS]].to_csv(tmp_path / "acs.csv", index=False)
@@ -294,10 +294,10 @@ def test_full_cli_and_saved_model(tmp_path):
     assert geo[INDEX].between(0, 100).all()
     assert geo.risk_rank.tolist() == list(range(1, 24))
     content = (tmp_path / "nc_heat_risk_map.html").read_text()
-    assert "SYNTHETIC DEMONSTRATION" in content and "L.geoJson" in content
+    assert "SIMULATED DEMONSTRATION" in content and "L.geoJson" in content
     bundle = joblib.load(tmp_path / "model_bundle.joblib")
     panel = pd.read_csv(tmp_path / "model_panel.csv", dtype={"GEOID": str})
     latest = panel[panel.year == 2024].sort_values("GEOID")
     np.testing.assert_allclose(predict_rates(bundle["model"], latest), geo.sort_values("GEOID").predicted_ed_rate)
-    assert report["provenance"]["mode"] == "synthetic"
+    assert report["provenance"]["mode"] == "simulated"
     assert len(report["morans_i"]) == 2

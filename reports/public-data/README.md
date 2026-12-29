@@ -70,7 +70,7 @@ Pearson r describes linear association; Spearman rho describes rank association.
 
 ## What is still needed for the original model
 
-An observed multi-year age-65+, June–August ED count/rate panel with senior denominators and consistent tract geography (or source-geography evaluation), plus historically aligned LST, canopy, impervious surface, senior-alone, senior-poverty, and older-housing predictors. The public observations acquired here do not satisfy that target contract. The original ML pipeline remains available in synthetic/local-input modes; it has not been relabeled as validated on these datasets.
+An observed multi-year age-65+, June–August ED count/rate panel with senior denominators and consistent tract geography (or source-geography evaluation), plus historically aligned LST, canopy, impervious surface, senior-alone, senior-poverty, and older-housing predictors. The public observations acquired here do not satisfy that target contract. The original ML pipeline remains available in simulated/local-input modes; it has not been relabeled as validated on these datasets.
 
 ## Files
 

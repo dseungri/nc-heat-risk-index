@@ -1,7 +1,7 @@
 """Ingest tract boundaries, annual exposures, ACS estimates, and senior ED rates.
 
 Real inputs must share a documented tract vintage. Missing real files never
-silently trigger synthetic data. Rates are summer visits per 100,000 seniors.
+silently trigger simulated data. Rates are summer visits per 100,000 seniors.
 """
 from __future__ import annotations
 
@@ -300,18 +300,18 @@ def align_health(panel: pd.DataFrame, health: pd.DataFrame, geography: str,
     return result
 
 
-def generate_synthetic_data(n_tracts: int = 160, years: range = range(2018, 2025),
+def generate_simulated_data(n_tracts: int = 160, years: range = range(2018, 2025),
                             seed: int = 42) -> tuple[gpd.GeoDataFrame, pd.DataFrame, dict]:
     """Generate fictional polygons and repeated annual data, entirely offline."""
     if n_tracts < 10 or len(years) < 4:
-        raise ValueError("Synthetic mode needs at least 10 tracts and four years.")
+        raise ValueError("Simulated mode needs at least 10 tracts and four years.")
     rng = np.random.default_rng(seed)
     width = int(np.ceil(np.sqrt(n_tracts * 1.6)))
     cells = np.arange(n_tracts)
     x, y = cells % width, cells // width
     tracts = validate_tracts(gpd.GeoDataFrame({
         "GEOID": [f"37001{i + 1:06d}" for i in cells],
-        "NAME": [f"Synthetic tract {i + 1:03d}" for i in cells],
+        "NAME": [f"Simulated tract {i + 1:03d}" for i in cells],
     }, geometry=[box(470000 + a * 6000, 180000 + b * 6000,
                      476000 + a * 6000, 186000 + b * 6000) for a, b in zip(x, y)], crs=CRS))
     urban = rng.beta(2, 2, n_tracts)
@@ -341,14 +341,14 @@ def generate_synthetic_data(n_tracts: int = 160, years: range = range(2018, 2025
             + 12 * np.sin(x / 3) + rng.normal(0, 14, n_tracts))
         frame["target_geography"] = "tract"
         frame["target_is_proxy"] = False
-        frame["data_source"] = "synthetic"
+        frame["data_source"] = "simulated"
         # Missing predictors exercise fold-local imputation. Never impute labels.
         for column in [*ENVIRONMENT, *DEMOGRAPHICS[2:]]:
             frame.loc[rng.random(n_tracts) < 0.025, column] = np.nan
         frames.append(frame)
     return tracts, pd.concat(frames, ignore_index=True), {
-        "mode": "synthetic", "seed": seed, "boundary_vintage": "fictional",
-        "target_units": "synthetic summer ED visits per 100,000 seniors",
+        "mode": "simulated", "seed": seed, "boundary_vintage": "fictional",
+        "target_units": "simulated summer ED visits per 100,000 seniors",
         "validation_scope": "Software demonstration only; no real health-risk validation.",
         "prediction_timing": "Retrospective summer exposure model, not a preseason forecast.",
     }

@@ -74,7 +74,7 @@ def make_risk_index(frame: pd.DataFrame, result: TrainingResult) -> tuple[pd.Dat
     return output, calibration, bundle
 
 
-def plot_importance(importance: pd.DataFrame, path: Path, model_name: str, synthetic: bool) -> None:
+def plot_importance(importance: pd.DataFrame, path: Path, model_name: str, simulated: bool) -> None:
     """Plot held-out permutation importance in rate-RMSE units with spread."""
     os.environ.setdefault("MPLCONFIGDIR", str(path.parent / ".mplconfig"))
     import matplotlib
@@ -92,8 +92,8 @@ def plot_importance(importance: pd.DataFrame, path: Path, model_name: str, synth
         ax.axvline(0, color="#89959d", linewidth=0.8)
         ax.set_xlabel("Increase in held-out RMSE after permutation\n(visits per 100,000 seniors; bars show ±1 permutation SD)")
         ax.set_title(f"What drives the model?  |  {model_name.replace('_', ' ').title()}", loc="left", pad=20, weight="bold")
-        fig.suptitle("SYNTHETIC DEMONSTRATION" if synthetic else "Temporal holdout · diagnostic feature importance",
-                     fontsize=10, color="#aa3343" if synthetic else "#52636d", x=0.99, ha="right")
+        fig.suptitle("SIMULATED DEMONSTRATION" if simulated else "Temporal holdout · diagnostic feature importance",
+                     fontsize=10, color="#aa3343" if simulated else "#52636d", x=0.99, ha="right")
         ax.grid(axis="x", alpha=0.15)
         ax.set_axisbelow(True)
         fig.savefig(path, dpi=180)
@@ -105,10 +105,10 @@ def create_map(spatial: gpd.GeoDataFrame, path: Path, metadata: dict) -> None:
     geographic = spatial.to_crs(4326).copy()
     bounds = geographic.total_bounds
     year = int(geographic.year.iloc[0])
-    synthetic = metadata["mode"] == "synthetic"
-    mode_label = "SYNTHETIC DEMONSTRATION · FICTIONAL TRACTS" if synthetic else "RETROSPECTIVE MODEL · AGES 65+"
+    simulated = metadata["mode"] == "simulated"
+    mode_label = "SIMULATED DEMONSTRATION · FICTIONAL TRACTS" if simulated else "RETROSPECTIVE MODEL · AGES 65+"
     scope = ("Generated data demonstrate the pipeline. These polygons and scores do not represent real NC health risk."
-             if synthetic else metadata["validation_scope"])
+             if simulated else metadata["validation_scope"])
     center = [(bounds[1] + bounds[3]) / 2, (bounds[0] + bounds[2]) / 2]
     map_ = folium.Map(location=center, zoom_start=8, tiles="OpenStreetMap", control_scale=True)
     map_.fit_bounds([[bounds[1], bounds[0]], [bounds[3], bounds[2]]], padding=(30, 30))
@@ -171,7 +171,7 @@ def export_outputs(tracts: gpd.GeoDataFrame, panel: pd.DataFrame, result: Traini
     # RFC 7946 GeoJSON is WGS84; processing and spatial statistics use EPSG:32119.
     spatial.to_crs(4326).to_file(output_dir / "nc_senior_heat_risk_index.geojson", driver="GeoJSON", index=False)
     create_map(spatial, output_dir / "nc_heat_risk_map.html", metadata)
-    plot_importance(result.importance, output_dir / "feature_importance.png", result.model_name, metadata["mode"] == "synthetic")
+    plot_importance(result.importance, output_dir / "feature_importance.png", result.model_name, metadata["mode"] == "simulated")
     result.importance.to_csv(output_dir / "feature_importance.csv", index=False)
     result.test_predictions.to_csv(output_dir / "test_predictions.csv", index=False)
     panel.to_csv(output_dir / "model_panel.csv", index=False)

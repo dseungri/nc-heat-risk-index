@@ -6,7 +6,7 @@ import importlib.metadata
 import logging
 from pathlib import Path
 
-from src.ingest import generate_synthetic_data, load_real_data
+from src.ingest import generate_simulated_data, load_real_data
 from src.preprocess import prepare_panel
 from src.train import train_models
 from src.index_and_map import export_outputs
@@ -15,10 +15,10 @@ from src.index_and_map import export_outputs
 def parser() -> argparse.ArgumentParser:
     """CLI configuration for data mode, temporal holdout, and output paths."""
     cli = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.ArgumentDefaultsHelpFormatter)
-    cli.add_argument("--mode", choices=["synthetic", "real"], default="synthetic")
+    cli.add_argument("--mode", choices=["simulated", "real"], default="simulated")
     cli.add_argument("--config", type=Path, help="Real-data JSON manifest")
     cli.add_argument("--output-dir", type=Path, default=Path("output"))
-    cli.add_argument("--n-tracts", type=int, default=160, help="Synthetic polygons")
+    cli.add_argument("--n-tracts", type=int, default=160, help="Simulated polygons")
     cli.add_argument("--seed", type=int, default=42)
     cli.add_argument("--train-end", type=int, default=2022)
     cli.add_argument("--test-start", type=int, default=2023)
@@ -36,13 +36,13 @@ def main(argv: list[str] | None = None) -> dict:
     cli = parser()
     args = cli.parse_args(argv)
     if args.mode == "real" and args.config is None:
-        cli.error("--mode real requires --config; missing inputs never trigger synthetic fallback")
-    if args.mode == "synthetic" and args.config is not None:
+        cli.error("--mode real requires --config; missing inputs never trigger simulated fallback")
+    if args.mode == "simulated" and args.config is not None:
         cli.error("--config requires --mode real")
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     logging.info("Starting %s pipeline", args.mode)
-    if args.mode == "synthetic":
-        tracts, panel, metadata = generate_synthetic_data(args.n_tracts, seed=args.seed)
+    if args.mode == "simulated":
+        tracts, panel, metadata = generate_simulated_data(args.n_tracts, seed=args.seed)
     else:
         tracts, panel, metadata = load_real_data(args.config)
     panel, quality = prepare_panel(panel, drop_uninhabited=not args.keep_uninhabited)

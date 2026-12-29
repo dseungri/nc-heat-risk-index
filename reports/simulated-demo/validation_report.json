@@ -142,10 +142,10 @@
   ],
   "importance_method": "Held-out permutation increase in RMSE; correlated features share importance.",
   "provenance": {
-    "mode": "synthetic",
+    "mode": "simulated",
     "seed": 42,
     "boundary_vintage": "fictional",
-    "target_units": "synthetic summer ED visits per 100,000 seniors",
+    "target_units": "simulated summer ED visits per 100,000 seniors",
     "validation_scope": "Software demonstration only; no real health-risk validation.",
     "prediction_timing": "Retrospective summer exposure model, not a preseason forecast.",
     "data_quality": {
